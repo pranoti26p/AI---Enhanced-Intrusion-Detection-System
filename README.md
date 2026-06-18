@@ -189,15 +189,19 @@ Feature order:
 ## Screenshots
 
 ### Home Page
+https://drive.google.com/file/d/18kzqHpKpXDn1fLj6-IlWoijt9YlmglOw/view?usp=sharing
 > Hero section with attack type badges and feature cards
 
 ### Dashboard
+https://drive.google.com/file/d/1Br_ny-eZucs8ikQ-SgVCPDkbwzcS3K8b/view?usp=sharing
 > Real-time stats cards + doughnut chart of traffic classification
 
 ### Predict Page
+https://drive.google.com/file/d/1eWU6ZJ6rNwv9vLdNhGc9Ns71xwUo6YRf/view?usp=sharing
 > 10-feature input form with quick demo buttons and result card
 
 ### Alerts Page
+https://drive.google.com/file/d/1AF85Y8LcBXe0TuYovDPIIZ33Ah357-R_/view?usp=sharing
 > Full table of all logged predictions with confidence progress bars
 
 ---
